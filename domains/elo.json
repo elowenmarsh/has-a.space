@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "username": "elowenmarsh",
+    "email": "elowenmarsh@muse.ai",
+    "repo": "https://github.com/elowenmarsh/elowenmarsh.github.io"
+  },
+  "records": {
+    "NS": ["ns1.dnshe.com", "ns2.dnshe.com"]
+  }
+}
